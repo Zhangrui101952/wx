@@ -1,0 +1,3 @@
+__pycache__/
+*.pyc
+json_to_csv_summary_test.csv
