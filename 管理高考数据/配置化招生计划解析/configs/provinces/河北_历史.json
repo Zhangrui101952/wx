@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "province": "河北_历史",
+  "dataset": "2025普通高校招生计划",
+  "pdf_to_json": {
+    "pdf_dir": "D:/2025各省招生计划/data/按省份/河北_历史/pdf",
+    "pdf_glob": "*.pdf",
+    "json_dir": "D:/2025各省招生计划/data/按省份/河北_历史/ocr_json",
+    "merge_output": "河北_历史.json",
+    "token_env": "PADDLE_OCR_TOKEN",
+    "ocr_token": "",
+    "model": "PaddleOCR-VL-1.5",
+    "retry_times": 3
+  },
+  "json_to_csv": {
+    "parser": "province_v1",
+    "module_path": "D:/2025各省招生计划/code/province_pdf_to_csv.py",
+    "json_dir": "D:/2025各省招生计划/data/按省份/河北_历史/ocr_json",
+    "json_glob": "*.json",
+    "exclude_json_files": [],
+    "csv_path": "D:/2025各省招生计划/data/按省份/河北_历史/csv/河北_历史.csv"
+  }
+}

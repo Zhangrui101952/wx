@@ -1,0 +1,23 @@
+{
+  "enabled": true,
+  "province": "山西",
+  "dataset": "2025征集志愿计划",
+  "pdf_to_json": {
+    "pdf_dir": "D:/2025各省招生计划/data/按省份/山西/pdf",
+    "pdf_glob": "*.pdf",
+    "json_dir": "D:/2025各省招生计划/data/按省份/山西/ocr_json",
+    "merge_output": "山西_征集志愿_2025.json",
+    "token_env": "PADDLE_OCR_TOKEN",
+    "ocr_token": "",
+    "model": "PaddleOCR-VL-1.5",
+    "retry_times": 3
+  },
+  "json_to_csv": {
+    "parser": "shanxi_zj_v1",
+    "module_path": "D:/2025各省招生计划/code/shanxi_zj_pdf_to_csv.py",
+    "json_dir": "D:/2025各省招生计划/data/按省份/山西/ocr_json",
+    "json_glob": "第*.json",
+    "exclude_json_files": [],
+    "csv_path": "D:/2025各省招生计划/data/按省份/山西/csv/山西征集志愿计划_2025_合并.csv"
+  }
+}

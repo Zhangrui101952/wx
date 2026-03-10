@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "province": "省份名称",
+  "dataset": "数据集标签（如：2025招生计划）",
+  "pdf_to_json": {
+    "pdf_dir": "PDF目录（绝对路径或相对当前脚本目录）",
+    "pdf_glob": "*.pdf",
+    "json_dir": "JSON输出目录（绝对路径或相对当前脚本目录）",
+    "merge_output": "省份合并JSON文件名.json",
+    "token_env": "PADDLE_OCR_TOKEN",
+    "ocr_token": "",
+    "model": "PaddleOCR-VL-1.5",
+    "retry_times": 3,
+    "optional_payload": {
+      "useDocOrientationClassify": false,
+      "useDocUnwarping": false,
+      "useChartRecognition": false
+    }
+  },
+  "json_to_csv": {
+    "parser": "province_v1 或 shanxi_zj_v1",
+    "module_path": "",
+    "json_dir": "JSON目录（绝对路径或相对当前脚本目录）",
+    "json_glob": "*.json",
+    "json_files": [],
+    "exclude_json_files": [],
+    "csv_path": "CSV输出路径（绝对路径或相对当前脚本目录）"
+  }
+}
