@@ -1,0 +1,5 @@
+snapshot.json
+*.log
+__pycache__/
+.env
+*.pyc
